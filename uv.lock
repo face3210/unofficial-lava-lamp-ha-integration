@@ -664,11 +664,11 @@ wheels = [
 
 [[package]]
 name = "home-assistant-intents"
-version = "2024.4.24"
+version = "2026.6.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/e3/2b/2e23e8cefb4a09e5973f13b56824790686df52051471bd17b9ec8486814b/home-assistant-intents-2024.4.24.tar.gz", hash = "sha256:a15db5a323454c3db9219534d75096969d23f47fa76abbde6e3b55cac24cbef8", size = 252104, upload-time = "2024-04-24T16:15:27.611Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/1d/2a/21faf7e37325be419dc9d7c4f1fc5d0456ad589ab32ccfc4656e0a26d43b/home_assistant_intents-2026.6.1.tar.gz", hash = "sha256:2d6b1307f0cd8c5c52191eeb188c0d913e6b340c3131029f0bf7969863d85193", size = 2881119, upload-time = "2026-06-02T14:51:52.306Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/dc/32/2bc76a7fdef1459b2c61821a5670724bb8a55f5fd6f6b6db8d9083c0ac33/home_assistant_intents-2024.4.24-py3-none-any.whl", hash = "sha256:6e07c022f4767f3dc7ad0f8ddc6cf225276fed1c3ea100621ef98c76def244d6", size = 282480, upload-time = "2024-04-24T16:15:25.676Z" },
+    { url = "https://files.pythonhosted.org/packages/22/9b/17b6b1d8bef1e54b73f3752f2b2d0a07a354ca6892ab721b6b8dd0b55340/home_assistant_intents-2026.6.1-py3-none-any.whl", hash = "sha256:614f275fea07f7926a3cebd39313904d7b9276e9ac9f2ad54facbe4bc75544c7", size = 2905952, upload-time = "2026-06-02T14:51:50.663Z" },
 ]
 
 [[package]]
@@ -1457,7 +1457,7 @@ dev = [
     { name = "aiodns", specifier = "==3.2.0" },
     { name = "ha-ffmpeg", specifier = "==3.2.0" },
     { name = "hassil", specifier = "==1.6.1" },
-    { name = "home-assistant-intents", specifier = "==2024.4.24" },
+    { name = "home-assistant-intents", specifier = "==2026.6.1" },
     { name = "homeassistant", specifier = "==2024.5.1" },
     { name = "josepy", specifier = "<2" },
     { name = "mutagen", specifier = "==1.47.0" },
