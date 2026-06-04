@@ -642,13 +642,16 @@ wheels = [
 
 [[package]]
 name = "hassil"
-version = "1.6.1"
+version = "3.6.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyyaml" },
     { name = "unicode-rbnf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/5c/e2/4070eab997f228acccf8bb7f922aa46e9314e8375ab670c947a08f4e28a2/hassil-1.6.1.tar.gz", hash = "sha256:8e43e8d36272e94ab20b962fc0cc3e0c3913f2b1b95dee0488d5440ff247cca7", size = 39445, upload-time = "2024-02-02T22:01:37.211Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/58/e5/52fbbe33c9f730c55adbec7da54f1a1ba89b4ec1ea26ee42284859c9be74/hassil-3.6.0.tar.gz", hash = "sha256:70506a27852867da91f86d55d7aaa7cb38e6253ea6f816127b13849c9ab375dc", size = 62855, upload-time = "2026-06-04T15:43:23.141Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/94/2a/e75adf17f2a1705c5ef9b6f97f8b1c2df0e195c6dd2434991666a29c94cb/hassil-3.6.0-py3-none-any.whl", hash = "sha256:cf686d2cfada65355a5121c4470df9eb4a57a79b84135cf67263a1c691c92e20", size = 52933, upload-time = "2026-06-04T15:43:21.824Z" },
+]
 
 [[package]]
 name = "home-assistant-bluetooth"
@@ -1423,10 +1426,11 @@ wheels = [
 
 [[package]]
 name = "unicode-rbnf"
-version = "1.0.0"
+version = "2.4.0"
 source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/57/1f/d952ba97832647e608700c36b22d1c4476016076c9ed1ce74ae814bea55a/unicode_rbnf-2.4.0.tar.gz", hash = "sha256:6d2f12a7581c69ea6218ee61fafcd2da46e1f9986bdcd0964c5151f7c2a938ac", size = 89069, upload-time = "2025-10-07T20:59:41.3Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/36/8c/b7cabfc1083f683770d38aa206b3c06eae807f6e1101c7fbfb68e90c8da9/unicode_rbnf-1.0.0-py3-none-any.whl", hash = "sha256:81e4fb66f50c8aa590b555505834405dc61d6230052f6d44a59e820392dd3758", size = 134923, upload-time = "2023-10-31T20:04:02.93Z" },
+    { url = "https://files.pythonhosted.org/packages/4b/21/82f5d435808cba330668a8b69efb180e3ef9739d4998e8cd0381e8c9cb23/unicode_rbnf-2.4.0-py3-none-any.whl", hash = "sha256:0176b30ac9b7b84008d7dc0f23078055dc10d2671fdadfab5747943243e20e2d", size = 141691, upload-time = "2025-10-07T20:59:40.139Z" },
 ]
 
 [[package]]
@@ -1456,7 +1460,7 @@ dev = [
 dev = [
     { name = "aiodns", specifier = "==3.2.0" },
     { name = "ha-ffmpeg", specifier = "==3.2.0" },
-    { name = "hassil", specifier = "==1.6.1" },
+    { name = "hassil", specifier = "==3.6.0" },
     { name = "home-assistant-intents", specifier = "==2024.4.24" },
     { name = "homeassistant", specifier = "==2024.5.1" },
     { name = "josepy", specifier = "<2" },
